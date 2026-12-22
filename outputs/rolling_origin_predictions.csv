@@ -1,0 +1,321 @@
+product,origin_training_observations,forecast_week,model,actual_units,forecast_units,absolute_error
+Aluzinc Roofing Sheet,12,2026-03-30,Naive last observation,84.0,76.0,8.0
+Aluzinc Roofing Sheet,12,2026-04-06,Naive last observation,88.0,76.0,12.0
+Aluzinc Roofing Sheet,12,2026-04-13,Naive last observation,91.0,76.0,15.0
+Aluzinc Roofing Sheet,12,2026-04-20,Naive last observation,95.0,76.0,19.0
+Aluzinc Roofing Sheet,12,2026-03-30,Three-week moving average,84.0,72.0,12.0
+Aluzinc Roofing Sheet,12,2026-04-06,Three-week moving average,88.0,72.0,16.0
+Aluzinc Roofing Sheet,12,2026-04-13,Three-week moving average,91.0,72.0,19.0
+Aluzinc Roofing Sheet,12,2026-04-20,Three-week moving average,95.0,72.0,23.0
+Aluzinc Roofing Sheet,12,2026-03-30,Holt linear trend,84.0,72.62380626192007,11.376193738079934
+Aluzinc Roofing Sheet,12,2026-04-06,Holt linear trend,88.0,71.7324417787719,16.2675582212281
+Aluzinc Roofing Sheet,12,2026-04-13,Holt linear trend,91.0,70.84107729562372,20.15892270437628
+Aluzinc Roofing Sheet,12,2026-04-20,Holt linear trend,95.0,69.94971281247555,25.050287187524447
+Aluzinc Roofing Sheet,12,2026-03-30,Damped Holt trend,84.0,72.74108021216047,11.258919787839531
+Aluzinc Roofing Sheet,12,2026-04-06,Damped Holt trend,88.0,71.88819360881344,16.111806391186562
+Aluzinc Roofing Sheet,12,2026-04-13,Damped Holt trend,91.0,71.03957143848314,19.960428561516864
+Aluzinc Roofing Sheet,12,2026-04-20,Damped Holt trend,95.0,70.1951923790045,24.804807620995504
+Aluzinc Roofing Sheet,14,2026-04-13,Naive last observation,91.0,88.0,3.0
+Aluzinc Roofing Sheet,14,2026-04-20,Naive last observation,95.0,88.0,7.0
+Aluzinc Roofing Sheet,14,2026-04-27,Naive last observation,93.0,88.0,5.0
+Aluzinc Roofing Sheet,14,2026-05-04,Naive last observation,89.0,88.0,1.0
+Aluzinc Roofing Sheet,14,2026-04-13,Three-week moving average,91.0,82.66666666666667,8.333333333333329
+Aluzinc Roofing Sheet,14,2026-04-20,Three-week moving average,95.0,82.66666666666667,12.333333333333329
+Aluzinc Roofing Sheet,14,2026-04-27,Three-week moving average,93.0,82.66666666666667,10.333333333333329
+Aluzinc Roofing Sheet,14,2026-05-04,Three-week moving average,89.0,82.66666666666667,6.333333333333329
+Aluzinc Roofing Sheet,14,2026-04-13,Holt linear trend,91.0,89.61535559114297,1.384644408857028
+Aluzinc Roofing Sheet,14,2026-04-20,Holt linear trend,95.0,91.23071121781992,3.769288782180084
+Aluzinc Roofing Sheet,14,2026-04-27,Holt linear trend,93.0,92.84606684449685,0.15393315550315378
+Aluzinc Roofing Sheet,14,2026-05-04,Holt linear trend,89.0,94.46142247117379,5.46142247117379
+Aluzinc Roofing Sheet,14,2026-04-13,Damped Holt trend,91.0,92.23244371666728,1.2324437166672766
+Aluzinc Roofing Sheet,14,2026-04-20,Damped Holt trend,95.0,95.56663923815209,0.5666392381520922
+Aluzinc Roofing Sheet,14,2026-04-27,Damped Holt trend,93.0,98.23399565533994,5.233995655339939
+Aluzinc Roofing Sheet,14,2026-05-04,Damped Holt trend,89.0,100.36788078909022,11.367880789090222
+Aluzinc Roofing Sheet,16,2026-04-27,Naive last observation,93.0,95.0,2.0
+Aluzinc Roofing Sheet,16,2026-05-04,Naive last observation,89.0,95.0,6.0
+Aluzinc Roofing Sheet,16,2026-05-11,Naive last observation,80.0,95.0,15.0
+Aluzinc Roofing Sheet,16,2026-05-18,Naive last observation,82.0,95.0,13.0
+Aluzinc Roofing Sheet,16,2026-04-27,Three-week moving average,93.0,91.33333333333333,1.6666666666666714
+Aluzinc Roofing Sheet,16,2026-05-04,Three-week moving average,89.0,91.33333333333333,2.3333333333333286
+Aluzinc Roofing Sheet,16,2026-05-11,Three-week moving average,80.0,91.33333333333333,11.333333333333329
+Aluzinc Roofing Sheet,16,2026-05-18,Three-week moving average,82.0,91.33333333333333,9.333333333333329
+Aluzinc Roofing Sheet,16,2026-04-27,Holt linear trend,93.0,96.8666660732103,3.866666073210297
+Aluzinc Roofing Sheet,16,2026-05-04,Holt linear trend,89.0,98.73333217820975,9.73333217820975
+Aluzinc Roofing Sheet,16,2026-05-11,Holt linear trend,80.0,100.59999828320919,20.59999828320919
+Aluzinc Roofing Sheet,16,2026-05-18,Holt linear trend,82.0,102.46666438820864,20.466664388208642
+Aluzinc Roofing Sheet,16,2026-04-27,Damped Holt trend,93.0,97.4974026421296,4.4974026421296
+Aluzinc Roofing Sheet,16,2026-05-04,Damped Holt trend,89.0,99.66172566948556,10.661725669485563
+Aluzinc Roofing Sheet,16,2026-05-11,Damped Holt trend,80.0,101.39318409290642,21.393184092906424
+Aluzinc Roofing Sheet,16,2026-05-18,Damped Holt trend,82.0,102.778350832872,20.778350832871993
+Aluzinc Roofing Sheet,18,2026-05-11,Naive last observation,80.0,89.0,9.0
+Aluzinc Roofing Sheet,18,2026-05-18,Naive last observation,82.0,89.0,7.0
+Aluzinc Roofing Sheet,18,2026-05-25,Naive last observation,73.0,89.0,16.0
+Aluzinc Roofing Sheet,18,2026-06-01,Naive last observation,73.0,89.0,16.0
+Aluzinc Roofing Sheet,18,2026-05-11,Three-week moving average,80.0,92.33333333333333,12.333333333333329
+Aluzinc Roofing Sheet,18,2026-05-18,Three-week moving average,82.0,92.33333333333333,10.333333333333329
+Aluzinc Roofing Sheet,18,2026-05-25,Three-week moving average,73.0,92.33333333333333,19.33333333333333
+Aluzinc Roofing Sheet,18,2026-06-01,Three-week moving average,73.0,92.33333333333333,19.33333333333333
+Aluzinc Roofing Sheet,18,2026-05-11,Holt linear trend,80.0,90.29407572271357,10.294075722713572
+Aluzinc Roofing Sheet,18,2026-05-18,Holt linear trend,82.0,91.58815136653928,9.588151366539279
+Aluzinc Roofing Sheet,18,2026-05-25,Holt linear trend,73.0,92.88222701036497,19.88222701036497
+Aluzinc Roofing Sheet,18,2026-06-01,Holt linear trend,73.0,94.17630265419066,21.176302654190664
+Aluzinc Roofing Sheet,18,2026-05-11,Damped Holt trend,80.0,87.19972259482799,7.199722594827989
+Aluzinc Roofing Sheet,18,2026-05-18,Damped Holt trend,82.0,85.08764001149723,3.0876400114972284
+Aluzinc Roofing Sheet,18,2026-05-25,Damped Holt trend,73.0,83.3979739448326,10.3979739448326
+Aluzinc Roofing Sheet,18,2026-06-01,Damped Holt trend,73.0,82.04624109150092,9.046241091500917
+Aluzinc Roofing Sheet,20,2026-05-25,Naive last observation,73.0,82.0,9.0
+Aluzinc Roofing Sheet,20,2026-06-01,Naive last observation,73.0,82.0,9.0
+Aluzinc Roofing Sheet,20,2026-06-08,Naive last observation,77.0,82.0,5.0
+Aluzinc Roofing Sheet,20,2026-06-15,Naive last observation,83.0,82.0,1.0
+Aluzinc Roofing Sheet,20,2026-05-25,Three-week moving average,73.0,83.66666666666667,10.666666666666671
+Aluzinc Roofing Sheet,20,2026-06-01,Three-week moving average,73.0,83.66666666666667,10.666666666666671
+Aluzinc Roofing Sheet,20,2026-06-08,Three-week moving average,77.0,83.66666666666667,6.666666666666671
+Aluzinc Roofing Sheet,20,2026-06-15,Three-week moving average,83.0,83.66666666666667,0.6666666666666714
+Aluzinc Roofing Sheet,20,2026-05-25,Holt linear trend,73.0,82.78947385776905,9.789473857769053
+Aluzinc Roofing Sheet,20,2026-06-01,Holt linear trend,73.0,83.57894773357633,10.578947733576328
+Aluzinc Roofing Sheet,20,2026-06-08,Holt linear trend,77.0,84.36842160938362,7.368421609383617
+Aluzinc Roofing Sheet,20,2026-06-15,Holt linear trend,83.0,85.15789548519089,2.157895485190892
+Aluzinc Roofing Sheet,20,2026-05-25,Damped Holt trend,73.0,79.44233697988732,6.442336979887315
+Aluzinc Roofing Sheet,20,2026-06-01,Damped Holt trend,73.0,78.39052579873403,5.390525798734032
+Aluzinc Roofing Sheet,20,2026-06-08,Damped Holt trend,77.0,77.54907685381141,0.5490768538114139
+Aluzinc Roofing Sheet,20,2026-06-15,Damped Holt trend,83.0,76.8759176978733,6.124082302126695
+Corrugated Roofing Sheet,12,2026-03-30,Naive last observation,140.0,127.0,13.0
+Corrugated Roofing Sheet,12,2026-04-06,Naive last observation,138.0,127.0,11.0
+Corrugated Roofing Sheet,12,2026-04-13,Naive last observation,159.0,127.0,32.0
+Corrugated Roofing Sheet,12,2026-04-20,Naive last observation,154.0,127.0,27.0
+Corrugated Roofing Sheet,12,2026-03-30,Three-week moving average,140.0,123.33333333333333,16.66666666666667
+Corrugated Roofing Sheet,12,2026-04-06,Three-week moving average,138.0,123.33333333333333,14.666666666666671
+Corrugated Roofing Sheet,12,2026-04-13,Three-week moving average,159.0,123.33333333333333,35.66666666666667
+Corrugated Roofing Sheet,12,2026-04-20,Three-week moving average,154.0,123.33333333333333,30.66666666666667
+Corrugated Roofing Sheet,12,2026-03-30,Holt linear trend,140.0,118.69695825871177,21.303041741288226
+Corrugated Roofing Sheet,12,2026-04-06,Holt linear trend,138.0,117.09905521773106,20.900944782268937
+Corrugated Roofing Sheet,12,2026-04-13,Holt linear trend,159.0,115.50115217675034,43.49884782324966
+Corrugated Roofing Sheet,12,2026-04-20,Holt linear trend,154.0,113.90324913576963,40.09675086423037
+Corrugated Roofing Sheet,12,2026-03-30,Damped Holt trend,140.0,118.84709941129354,21.15290058870646
+Corrugated Roofing Sheet,12,2026-04-06,Damped Holt trend,138.0,117.30888716869975,20.691112831300245
+Corrugated Roofing Sheet,12,2026-04-13,Damped Holt trend,159.0,115.77836598731892,43.22163401268108
+Corrugated Roofing Sheet,12,2026-04-20,Damped Holt trend,154.0,114.255497411845,39.744502588155
+Corrugated Roofing Sheet,14,2026-04-13,Naive last observation,159.0,138.0,21.0
+Corrugated Roofing Sheet,14,2026-04-20,Naive last observation,154.0,138.0,16.0
+Corrugated Roofing Sheet,14,2026-04-27,Naive last observation,158.0,138.0,20.0
+Corrugated Roofing Sheet,14,2026-05-04,Naive last observation,220.0,138.0,82.0
+Corrugated Roofing Sheet,14,2026-04-13,Three-week moving average,159.0,135.0,24.0
+Corrugated Roofing Sheet,14,2026-04-20,Three-week moving average,154.0,135.0,19.0
+Corrugated Roofing Sheet,14,2026-04-27,Three-week moving average,158.0,135.0,23.0
+Corrugated Roofing Sheet,14,2026-05-04,Three-week moving average,220.0,135.0,85.0
+Corrugated Roofing Sheet,14,2026-04-13,Holt linear trend,159.0,137.6542271401672,21.345772859832806
+Corrugated Roofing Sheet,14,2026-04-20,Holt linear trend,154.0,138.24917481553186,15.750825184468141
+Corrugated Roofing Sheet,14,2026-04-27,Holt linear trend,158.0,138.8441224908965,19.155877509103505
+Corrugated Roofing Sheet,14,2026-05-04,Holt linear trend,220.0,139.43907016626113,80.56092983373887
+Corrugated Roofing Sheet,14,2026-04-13,Damped Holt trend,159.0,137.60238469990568,21.397615300094316
+Corrugated Roofing Sheet,14,2026-04-20,Damped Holt trend,154.0,138.1587098451921,15.841290154807893
+Corrugated Roofing Sheet,14,2026-04-27,Damped Holt trend,158.0,138.71225333626825,19.287746663731753
+Corrugated Roofing Sheet,14,2026-05-04,Damped Holt trend,220.0,139.2630290815476,80.73697091845241
+Corrugated Roofing Sheet,16,2026-04-27,Naive last observation,158.0,154.0,4.0
+Corrugated Roofing Sheet,16,2026-05-04,Naive last observation,220.0,154.0,66.0
+Corrugated Roofing Sheet,16,2026-05-11,Naive last observation,134.0,154.0,20.0
+Corrugated Roofing Sheet,16,2026-05-18,Naive last observation,137.0,154.0,17.0
+Corrugated Roofing Sheet,16,2026-04-27,Three-week moving average,158.0,150.33333333333334,7.666666666666657
+Corrugated Roofing Sheet,16,2026-05-04,Three-week moving average,220.0,150.33333333333334,69.66666666666666
+Corrugated Roofing Sheet,16,2026-05-11,Three-week moving average,134.0,150.33333333333334,16.333333333333343
+Corrugated Roofing Sheet,16,2026-05-18,Three-week moving average,137.0,150.33333333333334,13.333333333333343
+Corrugated Roofing Sheet,16,2026-04-27,Holt linear trend,158.0,156.12733829998598,1.8726617000140209
+Corrugated Roofing Sheet,16,2026-05-04,Holt linear trend,220.0,157.8682229536328,62.131777046367205
+Corrugated Roofing Sheet,16,2026-05-11,Holt linear trend,134.0,159.60910760727964,25.60910760727964
+Corrugated Roofing Sheet,16,2026-05-18,Holt linear trend,137.0,161.34999226092646,24.349992260926456
+Corrugated Roofing Sheet,16,2026-04-27,Damped Holt trend,158.0,155.98801470327714,2.0119852967228553
+Corrugated Roofing Sheet,16,2026-05-04,Damped Holt trend,220.0,157.61188965598285,62.38811034401715
+Corrugated Roofing Sheet,16,2026-05-11,Damped Holt trend,134.0,159.22764523265087,25.22764523265087
+Corrugated Roofing Sheet,16,2026-05-18,Damped Holt trend,137.0,160.83532203016782,23.835322030167816
+Corrugated Roofing Sheet,18,2026-05-11,Naive last observation,134.0,220.0,86.0
+Corrugated Roofing Sheet,18,2026-05-18,Naive last observation,137.0,220.0,83.0
+Corrugated Roofing Sheet,18,2026-05-25,Naive last observation,128.0,220.0,92.0
+Corrugated Roofing Sheet,18,2026-06-01,Naive last observation,124.0,220.0,96.0
+Corrugated Roofing Sheet,18,2026-05-11,Three-week moving average,134.0,177.33333333333334,43.33333333333334
+Corrugated Roofing Sheet,18,2026-05-18,Three-week moving average,137.0,177.33333333333334,40.33333333333334
+Corrugated Roofing Sheet,18,2026-05-25,Three-week moving average,128.0,177.33333333333334,49.33333333333334
+Corrugated Roofing Sheet,18,2026-06-01,Three-week moving average,124.0,177.33333333333334,53.33333333333334
+Corrugated Roofing Sheet,18,2026-05-11,Holt linear trend,134.0,215.4042009951515,81.40420099515151
+Corrugated Roofing Sheet,18,2026-05-18,Holt linear trend,137.0,235.63717086222363,98.63717086222363
+Corrugated Roofing Sheet,18,2026-05-25,Holt linear trend,128.0,255.87014072929577,127.87014072929577
+Corrugated Roofing Sheet,18,2026-06-01,Holt linear trend,124.0,276.10311059636786,152.10311059636786
+Corrugated Roofing Sheet,18,2026-05-11,Damped Holt trend,134.0,215.2383110789327,81.2383110789327
+Corrugated Roofing Sheet,18,2026-05-18,Damped Holt trend,137.0,235.2563396747932,98.2563396747932
+Corrugated Roofing Sheet,18,2026-05-25,Damped Holt trend,128.0,255.1742781276744,127.1742781276744
+Corrugated Roofing Sheet,18,2026-06-01,Damped Holt trend,124.0,274.9926268882912,150.99262688829123
+Corrugated Roofing Sheet,20,2026-05-25,Naive last observation,128.0,137.0,9.0
+Corrugated Roofing Sheet,20,2026-06-01,Naive last observation,124.0,137.0,13.0
+Corrugated Roofing Sheet,20,2026-06-08,Naive last observation,130.0,137.0,7.0
+Corrugated Roofing Sheet,20,2026-06-15,Naive last observation,137.0,137.0,0.0
+Corrugated Roofing Sheet,20,2026-05-25,Three-week moving average,128.0,163.66666666666666,35.66666666666666
+Corrugated Roofing Sheet,20,2026-06-01,Three-week moving average,124.0,163.66666666666666,39.66666666666666
+Corrugated Roofing Sheet,20,2026-06-08,Three-week moving average,130.0,163.66666666666666,33.66666666666666
+Corrugated Roofing Sheet,20,2026-06-15,Three-week moving average,137.0,163.66666666666666,26.666666666666657
+Corrugated Roofing Sheet,20,2026-05-25,Holt linear trend,128.0,156.6367753368319,28.636775336831903
+Corrugated Roofing Sheet,20,2026-06-01,Holt linear trend,124.0,158.27361378434074,34.27361378434074
+Corrugated Roofing Sheet,20,2026-06-08,Holt linear trend,130.0,159.9104522318496,29.910452231849604
+Corrugated Roofing Sheet,20,2026-06-15,Holt linear trend,137.0,161.54729067935844,24.54729067935844
+Corrugated Roofing Sheet,20,2026-05-25,Damped Holt trend,128.0,156.18726907795786,28.187269077957865
+Corrugated Roofing Sheet,20,2026-06-01,Damped Holt trend,124.0,157.7235800798054,33.7235800798054
+Corrugated Roofing Sheet,20,2026-06-08,Damped Holt trend,130.0,159.25220952664367,29.252209526643668
+Corrugated Roofing Sheet,20,2026-06-15,Damped Holt trend,137.0,160.7731958262478,23.773195826247786
+Longspan Roofing Sheet,12,2026-03-30,Naive last observation,94.0,91.0,3.0
+Longspan Roofing Sheet,12,2026-04-06,Naive last observation,102.0,91.0,11.0
+Longspan Roofing Sheet,12,2026-04-13,Naive last observation,110.0,91.0,19.0
+Longspan Roofing Sheet,12,2026-04-20,Naive last observation,109.0,91.0,18.0
+Longspan Roofing Sheet,12,2026-03-30,Three-week moving average,94.0,85.66666666666667,8.333333333333329
+Longspan Roofing Sheet,12,2026-04-06,Three-week moving average,102.0,85.66666666666667,16.33333333333333
+Longspan Roofing Sheet,12,2026-04-13,Three-week moving average,110.0,85.66666666666667,24.33333333333333
+Longspan Roofing Sheet,12,2026-04-20,Three-week moving average,109.0,85.66666666666667,23.33333333333333
+Longspan Roofing Sheet,12,2026-03-30,Holt linear trend,94.0,91.27268041052365,2.727319589476352
+Longspan Roofing Sheet,12,2026-04-06,Holt linear trend,102.0,91.54536092129217,10.454639078707828
+Longspan Roofing Sheet,12,2026-04-13,Holt linear trend,110.0,91.81804143206068,18.18195856793932
+Longspan Roofing Sheet,12,2026-04-20,Holt linear trend,109.0,92.0907219428292,16.909278057170795
+Longspan Roofing Sheet,12,2026-03-30,Damped Holt trend,94.0,95.91387275663006,1.913872756630056
+Longspan Roofing Sheet,12,2026-04-06,Damped Holt trend,102.0,99.84497103331843,2.15502896668157
+Longspan Roofing Sheet,12,2026-04-13,Damped Holt trend,110.0,102.98984965536691,7.0101503446330895
+Longspan Roofing Sheet,12,2026-04-20,Damped Holt trend,109.0,105.50575255356391,3.4942474464360913
+Longspan Roofing Sheet,14,2026-04-13,Naive last observation,110.0,102.0,8.0
+Longspan Roofing Sheet,14,2026-04-20,Naive last observation,109.0,102.0,7.0
+Longspan Roofing Sheet,14,2026-04-27,Naive last observation,108.0,102.0,6.0
+Longspan Roofing Sheet,14,2026-05-04,Naive last observation,106.0,102.0,4.0
+Longspan Roofing Sheet,14,2026-04-13,Three-week moving average,110.0,95.66666666666667,14.333333333333329
+Longspan Roofing Sheet,14,2026-04-20,Three-week moving average,109.0,95.66666666666667,13.333333333333329
+Longspan Roofing Sheet,14,2026-04-27,Three-week moving average,108.0,95.66666666666667,12.333333333333329
+Longspan Roofing Sheet,14,2026-05-04,Three-week moving average,106.0,95.66666666666667,10.333333333333329
+Longspan Roofing Sheet,14,2026-04-13,Holt linear trend,110.0,103.0769231316814,6.923076868318603
+Longspan Roofing Sheet,14,2026-04-20,Holt linear trend,109.0,104.15384636656476,4.846153633435236
+Longspan Roofing Sheet,14,2026-04-27,Holt linear trend,108.0,105.23076960144815,2.769230398551855
+Longspan Roofing Sheet,14,2026-05-04,Holt linear trend,106.0,106.30769283633153,0.3076928363315261
+Longspan Roofing Sheet,14,2026-04-13,Damped Holt trend,110.0,103.02572322960904,6.974276770390958
+Longspan Roofing Sheet,14,2026-04-20,Damped Holt trend,109.0,104.0463179463988,4.953682053601199
+Longspan Roofing Sheet,14,2026-04-27,Damped Holt trend,108.0,105.06180968960462,2.9381903103953846
+Longspan Roofing Sheet,14,2026-05-04,Damped Holt trend,106.0,106.07222397409441,0.07222397409441328
+Longspan Roofing Sheet,16,2026-04-27,Naive last observation,108.0,109.0,1.0
+Longspan Roofing Sheet,16,2026-05-04,Naive last observation,106.0,109.0,3.0
+Longspan Roofing Sheet,16,2026-05-11,Naive last observation,105.0,109.0,4.0
+Longspan Roofing Sheet,16,2026-05-18,Naive last observation,95.0,109.0,14.0
+Longspan Roofing Sheet,16,2026-04-27,Three-week moving average,108.0,107.0,1.0
+Longspan Roofing Sheet,16,2026-05-04,Three-week moving average,106.0,107.0,1.0
+Longspan Roofing Sheet,16,2026-05-11,Three-week moving average,105.0,107.0,2.0
+Longspan Roofing Sheet,16,2026-05-18,Three-week moving average,95.0,107.0,12.0
+Longspan Roofing Sheet,16,2026-04-27,Holt linear trend,108.0,110.7122857336037,2.712285733603693
+Longspan Roofing Sheet,16,2026-05-04,Holt linear trend,106.0,112.42457133968763,6.424571339687631
+Longspan Roofing Sheet,16,2026-05-11,Holt linear trend,105.0,114.13685694577157,9.13685694577157
+Longspan Roofing Sheet,16,2026-05-18,Holt linear trend,95.0,115.84914255185552,20.849142551855522
+Longspan Roofing Sheet,16,2026-04-27,Damped Holt trend,108.0,110.8413560862859,2.8413560862858986
+Longspan Roofing Sheet,16,2026-05-04,Damped Holt trend,106.0,111.5785208954347,5.578520895434707
+Longspan Roofing Sheet,16,2026-05-11,Damped Holt trend,105.0,112.1682527428184,7.168252742818396
+Longspan Roofing Sheet,16,2026-05-18,Damped Holt trend,95.0,112.64003822077706,17.640038220777058
+Longspan Roofing Sheet,18,2026-05-11,Naive last observation,105.0,106.0,1.0
+Longspan Roofing Sheet,18,2026-05-18,Naive last observation,95.0,106.0,11.0
+Longspan Roofing Sheet,18,2026-05-25,Naive last observation,89.0,106.0,17.0
+Longspan Roofing Sheet,18,2026-06-01,Naive last observation,86.0,106.0,20.0
+Longspan Roofing Sheet,18,2026-05-11,Three-week moving average,105.0,107.66666666666667,2.6666666666666714
+Longspan Roofing Sheet,18,2026-05-18,Three-week moving average,95.0,107.66666666666667,12.666666666666671
+Longspan Roofing Sheet,18,2026-05-25,Three-week moving average,89.0,107.66666666666667,18.66666666666667
+Longspan Roofing Sheet,18,2026-06-01,Three-week moving average,86.0,107.66666666666667,21.66666666666667
+Longspan Roofing Sheet,18,2026-05-11,Holt linear trend,105.0,107.05882347876349,2.058823478763486
+Longspan Roofing Sheet,18,2026-05-18,Holt linear trend,95.0,108.11764689434295,13.117646894342954
+Longspan Roofing Sheet,18,2026-05-25,Holt linear trend,89.0,109.17647030992244,20.176470309922436
+Longspan Roofing Sheet,18,2026-06-01,Holt linear trend,86.0,110.2352937255019,24.235293725501904
+Longspan Roofing Sheet,18,2026-05-11,Damped Holt trend,105.0,104.68984729332313,0.3101527066768739
+Longspan Roofing Sheet,18,2026-05-18,Damped Holt trend,95.0,103.6417251099312,8.641725109931201
+Longspan Roofing Sheet,18,2026-05-25,Damped Holt trend,89.0,102.80322736321767,13.803227363217673
+Longspan Roofing Sheet,18,2026-06-01,Damped Holt trend,86.0,102.13242916584684,16.132429165846844
+Longspan Roofing Sheet,20,2026-05-25,Naive last observation,89.0,95.0,6.0
+Longspan Roofing Sheet,20,2026-06-01,Naive last observation,86.0,95.0,9.0
+Longspan Roofing Sheet,20,2026-06-08,Naive last observation,90.0,95.0,5.0
+Longspan Roofing Sheet,20,2026-06-15,Naive last observation,104.0,95.0,9.0
+Longspan Roofing Sheet,20,2026-05-25,Three-week moving average,89.0,102.0,13.0
+Longspan Roofing Sheet,20,2026-06-01,Three-week moving average,86.0,102.0,16.0
+Longspan Roofing Sheet,20,2026-06-08,Three-week moving average,90.0,102.0,12.0
+Longspan Roofing Sheet,20,2026-06-15,Three-week moving average,104.0,102.0,2.0
+Longspan Roofing Sheet,20,2026-05-25,Holt linear trend,89.0,95.36840329792942,6.368403297929419
+Longspan Roofing Sheet,20,2026-06-01,Holt linear trend,86.0,95.73680643014576,9.736806430145762
+Longspan Roofing Sheet,20,2026-06-08,Holt linear trend,90.0,96.10520956236212,6.10520956236212
+Longspan Roofing Sheet,20,2026-06-15,Holt linear trend,104.0,96.47361269457846,7.526387305421537
+Longspan Roofing Sheet,20,2026-05-25,Damped Holt trend,89.0,89.44332451480201,0.44332451480201485
+Longspan Roofing Sheet,20,2026-06-01,Damped Holt trend,86.0,84.23345136012277,1.7665486398772288
+Longspan Roofing Sheet,20,2026-06-08,Damped Holt trend,90.0,80.06555283637938,9.934447163620618
+Longspan Roofing Sheet,20,2026-06-15,Damped Holt trend,104.0,76.73123401738466,27.268765982615335
+Roofing Accessories,12,2026-03-30,Naive last observation,67.0,60.0,7.0
+Roofing Accessories,12,2026-04-06,Naive last observation,66.0,60.0,6.0
+Roofing Accessories,12,2026-04-13,Naive last observation,67.0,60.0,7.0
+Roofing Accessories,12,2026-04-20,Naive last observation,73.0,60.0,13.0
+Roofing Accessories,12,2026-03-30,Three-week moving average,67.0,55.0,12.0
+Roofing Accessories,12,2026-04-06,Three-week moving average,66.0,55.0,11.0
+Roofing Accessories,12,2026-04-13,Three-week moving average,67.0,55.0,12.0
+Roofing Accessories,12,2026-04-20,Three-week moving average,73.0,55.0,18.0
+Roofing Accessories,12,2026-03-30,Holt linear trend,67.0,59.909078374177035,7.090921625822965
+Roofing Accessories,12,2026-04-06,Holt linear trend,66.0,59.81815682421471,6.181843175785289
+Roofing Accessories,12,2026-04-13,Holt linear trend,67.0,59.72723527425238,7.272764725747621
+Roofing Accessories,12,2026-04-20,Holt linear trend,73.0,59.636313724290055,13.363686275709945
+Roofing Accessories,12,2026-03-30,Damped Holt trend,67.0,60.04701241168672,6.9529875883132775
+Roofing Accessories,12,2026-04-06,Damped Holt trend,66.0,60.08462240002555,5.915377599974448
+Roofing Accessories,12,2026-04-13,Damped Holt trend,67.0,60.11471039069675,6.88528960930325
+Roofing Accessories,12,2026-04-20,Damped Holt trend,73.0,60.13878078323381,12.861219216766187
+Roofing Accessories,14,2026-04-13,Naive last observation,67.0,66.0,1.0
+Roofing Accessories,14,2026-04-20,Naive last observation,73.0,66.0,7.0
+Roofing Accessories,14,2026-04-27,Naive last observation,71.0,66.0,5.0
+Roofing Accessories,14,2026-05-04,Naive last observation,70.0,66.0,4.0
+Roofing Accessories,14,2026-04-13,Three-week moving average,67.0,64.33333333333333,2.6666666666666714
+Roofing Accessories,14,2026-04-20,Three-week moving average,73.0,64.33333333333333,8.666666666666671
+Roofing Accessories,14,2026-04-27,Three-week moving average,71.0,64.33333333333333,6.666666666666671
+Roofing Accessories,14,2026-05-04,Three-week moving average,70.0,64.33333333333333,5.666666666666671
+Roofing Accessories,14,2026-04-13,Holt linear trend,67.0,66.38461560211533,0.615384397884668
+Roofing Accessories,14,2026-04-20,Holt linear trend,73.0,66.76923118359828,6.230768816401721
+Roofing Accessories,14,2026-04-27,Holt linear trend,71.0,67.15384676508121,3.8461532349187877
+Roofing Accessories,14,2026-05-04,Holt linear trend,70.0,67.53846234656416,2.4615376534358404
+Roofing Accessories,14,2026-04-13,Damped Holt trend,67.0,66.35877338451043,0.6412266154895718
+Roofing Accessories,14,2026-04-20,Damped Holt trend,73.0,66.71575288192552,6.284247118074475
+Roofing Accessories,14,2026-04-27,Damped Holt trend,71.0,67.07094748185354,3.929052518146463
+Roofing Accessories,14,2026-05-04,Damped Holt trend,70.0,67.42436610878191,2.5756338912180894
+Roofing Accessories,16,2026-04-27,Naive last observation,71.0,73.0,2.0
+Roofing Accessories,16,2026-05-04,Naive last observation,70.0,73.0,3.0
+Roofing Accessories,16,2026-05-11,Naive last observation,65.0,73.0,8.0
+Roofing Accessories,16,2026-05-18,Naive last observation,60.0,73.0,13.0
+Roofing Accessories,16,2026-04-27,Three-week moving average,71.0,68.66666666666667,2.3333333333333286
+Roofing Accessories,16,2026-05-04,Three-week moving average,70.0,68.66666666666667,1.3333333333333286
+Roofing Accessories,16,2026-05-11,Three-week moving average,65.0,68.66666666666667,3.6666666666666714
+Roofing Accessories,16,2026-05-18,Three-week moving average,60.0,68.66666666666667,8.666666666666671
+Roofing Accessories,16,2026-04-27,Holt linear trend,71.0,73.7999029671019,2.7999029671019002
+Roofing Accessories,16,2026-05-04,Holt linear trend,70.0,74.5998060116913,4.5998060116912995
+Roofing Accessories,16,2026-05-11,Holt linear trend,65.0,75.39970905628068,10.399709056280685
+Roofing Accessories,16,2026-05-18,Holt linear trend,60.0,76.19961210087008,16.199612100870084
+Roofing Accessories,16,2026-04-27,Damped Holt trend,71.0,75.01676779126385,4.016767791263845
+Roofing Accessories,16,2026-05-04,Damped Holt trend,70.0,76.63018208518551,6.63018208518551
+Roofing Accessories,16,2026-05-11,Damped Holt trend,65.0,77.92091352032413,12.920913520324135
+Roofing Accessories,16,2026-05-18,Damped Holt trend,60.0,78.95349866843604,18.95349866843604
+Roofing Accessories,18,2026-05-11,Naive last observation,65.0,70.0,5.0
+Roofing Accessories,18,2026-05-18,Naive last observation,60.0,70.0,10.0
+Roofing Accessories,18,2026-05-25,Naive last observation,59.0,70.0,11.0
+Roofing Accessories,18,2026-06-01,Naive last observation,61.0,70.0,9.0
+Roofing Accessories,18,2026-05-11,Three-week moving average,65.0,71.33333333333333,6.333333333333329
+Roofing Accessories,18,2026-05-18,Three-week moving average,60.0,71.33333333333333,11.333333333333329
+Roofing Accessories,18,2026-05-25,Three-week moving average,59.0,71.33333333333333,12.333333333333329
+Roofing Accessories,18,2026-06-01,Three-week moving average,61.0,71.33333333333333,10.333333333333329
+Roofing Accessories,18,2026-05-11,Holt linear trend,65.0,70.52941194245605,5.529411942456051
+Roofing Accessories,18,2026-05-18,Holt linear trend,60.0,71.05882385918049,11.058823859180492
+Roofing Accessories,18,2026-05-25,Holt linear trend,59.0,71.58823577590492,12.58823577590492
+Roofing Accessories,18,2026-06-01,Holt linear trend,61.0,72.11764769262935,11.117647692629347
+Roofing Accessories,18,2026-05-11,Damped Holt trend,65.0,70.01835051947481,5.018350519474808
+Roofing Accessories,18,2026-05-18,Damped Holt trend,60.0,70.03303092233935,10.03303092233935
+Roofing Accessories,18,2026-05-25,Damped Holt trend,59.0,70.04477524463167,11.044775244631666
+Roofing Accessories,18,2026-06-01,Damped Holt trend,61.0,70.05417070246608,9.054170702466081
+Roofing Accessories,20,2026-05-25,Naive last observation,59.0,60.0,1.0
+Roofing Accessories,20,2026-06-01,Naive last observation,61.0,60.0,1.0
+Roofing Accessories,20,2026-06-08,Naive last observation,62.0,60.0,2.0
+Roofing Accessories,20,2026-06-15,Naive last observation,62.0,60.0,2.0
+Roofing Accessories,20,2026-05-25,Three-week moving average,59.0,65.0,6.0
+Roofing Accessories,20,2026-06-01,Three-week moving average,61.0,65.0,4.0
+Roofing Accessories,20,2026-06-08,Three-week moving average,62.0,65.0,3.0
+Roofing Accessories,20,2026-06-15,Three-week moving average,62.0,65.0,3.0
+Roofing Accessories,20,2026-05-25,Holt linear trend,59.0,59.94738108731568,0.9473810873156765
+Roofing Accessories,20,2026-06-01,Holt linear trend,61.0,59.894762100909624,1.1052378990903762
+Roofing Accessories,20,2026-06-08,Holt linear trend,62.0,59.84214311450358,2.1578568854964217
+Roofing Accessories,20,2026-06-15,Holt linear trend,62.0,59.789524128097526,2.2104758719024744
+Roofing Accessories,20,2026-05-25,Damped Holt trend,59.0,60.0106906718443,1.0106906718443014
+Roofing Accessories,20,2026-06-01,Damped Holt trend,61.0,60.01924314955579,0.9807568504442088
+Roofing Accessories,20,2026-06-08,Damped Holt trend,62.0,60.02608513172498,1.973914868275017
+Roofing Accessories,20,2026-06-15,Damped Holt trend,62.0,60.031558717460335,1.9684412825396649

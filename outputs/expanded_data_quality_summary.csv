@@ -1,0 +1,9 @@
+check,issue_count,result
+Missing cells,0,No missing cells
+Duplicate full rows,0,No duplicate full rows
+Duplicate product-week records,0,No duplicate product-week records
+Negative sales,0,No negative sales values
+Non-positive prices,0,Prices are positive
+Invalid lead times,0,Lead times are positive whole weeks
+Invalid weekly intervals,0,All observations are seven days apart
+Potential sales outliers (IQR),1,Flagged for review; no automatic removal

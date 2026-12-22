@@ -1,0 +1,97 @@
+week,product,units_sold,unit_price_GHS,supplier_lead_time_weeks
+2026-01-05,Aluzinc Roofing Sheet,67,125,2
+2026-01-12,Aluzinc Roofing Sheet,83,125,2
+2026-01-19,Aluzinc Roofing Sheet,86,125,2
+2026-01-26,Aluzinc Roofing Sheet,90,125,2
+2026-02-02,Aluzinc Roofing Sheet,83,125,2
+2026-02-09,Aluzinc Roofing Sheet,89,125,2
+2026-02-16,Aluzinc Roofing Sheet,82,125,2
+2026-02-23,Aluzinc Roofing Sheet,74,125,2
+2026-03-02,Aluzinc Roofing Sheet,71,125,2
+2026-03-09,Aluzinc Roofing Sheet,68,125,2
+2026-03-16,Aluzinc Roofing Sheet,72,125,2
+2026-03-23,Aluzinc Roofing Sheet,76,125,2
+2026-03-30,Aluzinc Roofing Sheet,84,125,2
+2026-04-06,Aluzinc Roofing Sheet,88,125,2
+2026-04-13,Aluzinc Roofing Sheet,91,125,2
+2026-04-20,Aluzinc Roofing Sheet,95,125,2
+2026-04-27,Aluzinc Roofing Sheet,93,125,2
+2026-05-04,Aluzinc Roofing Sheet,89,125,2
+2026-05-11,Aluzinc Roofing Sheet,80,125,2
+2026-05-18,Aluzinc Roofing Sheet,82,125,2
+2026-05-25,Aluzinc Roofing Sheet,73,125,2
+2026-06-01,Aluzinc Roofing Sheet,73,125,2
+2026-06-08,Aluzinc Roofing Sheet,77,125,2
+2026-06-15,Aluzinc Roofing Sheet,83,125,2
+2026-01-05,Corrugated Roofing Sheet,127,85,2
+2026-01-12,Corrugated Roofing Sheet,131,85,2
+2026-01-19,Corrugated Roofing Sheet,143,85,2
+2026-01-26,Corrugated Roofing Sheet,137,85,2
+2026-02-02,Corrugated Roofing Sheet,148,85,2
+2026-02-09,Corrugated Roofing Sheet,130,85,2
+2026-02-16,Corrugated Roofing Sheet,130,85,2
+2026-02-23,Corrugated Roofing Sheet,121,85,2
+2026-03-02,Corrugated Roofing Sheet,112,85,2
+2026-03-09,Corrugated Roofing Sheet,129,85,2
+2026-03-16,Corrugated Roofing Sheet,114,85,2
+2026-03-23,Corrugated Roofing Sheet,127,85,2
+2026-03-30,Corrugated Roofing Sheet,140,85,2
+2026-04-06,Corrugated Roofing Sheet,138,85,2
+2026-04-13,Corrugated Roofing Sheet,159,85,2
+2026-04-20,Corrugated Roofing Sheet,154,85,2
+2026-04-27,Corrugated Roofing Sheet,158,85,2
+2026-05-04,Corrugated Roofing Sheet,220,85,2
+2026-05-11,Corrugated Roofing Sheet,134,85,2
+2026-05-18,Corrugated Roofing Sheet,137,85,2
+2026-05-25,Corrugated Roofing Sheet,128,85,2
+2026-06-01,Corrugated Roofing Sheet,124,85,2
+2026-06-08,Corrugated Roofing Sheet,130,85,2
+2026-06-15,Corrugated Roofing Sheet,137,85,2
+2026-01-05,Longspan Roofing Sheet,88,110,3
+2026-01-12,Longspan Roofing Sheet,91,110,3
+2026-01-19,Longspan Roofing Sheet,98,110,3
+2026-01-26,Longspan Roofing Sheet,100,110,3
+2026-02-02,Longspan Roofing Sheet,97,110,3
+2026-02-09,Longspan Roofing Sheet,98,110,3
+2026-02-16,Longspan Roofing Sheet,93,110,3
+2026-02-23,Longspan Roofing Sheet,89,110,3
+2026-03-02,Longspan Roofing Sheet,85,110,3
+2026-03-09,Longspan Roofing Sheet,82,110,3
+2026-03-16,Longspan Roofing Sheet,84,110,3
+2026-03-23,Longspan Roofing Sheet,91,110,3
+2026-03-30,Longspan Roofing Sheet,94,110,3
+2026-04-06,Longspan Roofing Sheet,102,110,3
+2026-04-13,Longspan Roofing Sheet,110,110,3
+2026-04-20,Longspan Roofing Sheet,109,110,3
+2026-04-27,Longspan Roofing Sheet,108,110,3
+2026-05-04,Longspan Roofing Sheet,106,110,3
+2026-05-11,Longspan Roofing Sheet,105,110,3
+2026-05-18,Longspan Roofing Sheet,95,110,3
+2026-05-25,Longspan Roofing Sheet,89,110,3
+2026-06-01,Longspan Roofing Sheet,86,110,3
+2026-06-08,Longspan Roofing Sheet,90,110,3
+2026-06-15,Longspan Roofing Sheet,104,110,3
+2026-01-05,Roofing Accessories,61,25,1
+2026-01-12,Roofing Accessories,59,25,1
+2026-01-19,Roofing Accessories,69,25,1
+2026-01-26,Roofing Accessories,71,25,1
+2026-02-02,Roofing Accessories,66,25,1
+2026-02-09,Roofing Accessories,64,25,1
+2026-02-16,Roofing Accessories,59,25,1
+2026-02-23,Roofing Accessories,56,25,1
+2026-03-02,Roofing Accessories,52,25,1
+2026-03-09,Roofing Accessories,50,25,1
+2026-03-16,Roofing Accessories,55,25,1
+2026-03-23,Roofing Accessories,60,25,1
+2026-03-30,Roofing Accessories,67,25,1
+2026-04-06,Roofing Accessories,66,25,1
+2026-04-13,Roofing Accessories,67,25,1
+2026-04-20,Roofing Accessories,73,25,1
+2026-04-27,Roofing Accessories,71,25,1
+2026-05-04,Roofing Accessories,70,25,1
+2026-05-11,Roofing Accessories,65,25,1
+2026-05-18,Roofing Accessories,60,25,1
+2026-05-25,Roofing Accessories,59,25,1
+2026-06-01,Roofing Accessories,61,25,1
+2026-06-08,Roofing Accessories,62,25,1
+2026-06-15,Roofing Accessories,62,25,1

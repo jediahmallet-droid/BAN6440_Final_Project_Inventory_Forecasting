@@ -1,0 +1,17 @@
+product,model,MAE,RMSE,forecast_observations,rolling_origins
+Aluzinc Roofing Sheet,Damped Holt trend,9.805259228769987,12.127470088191837,20,5
+Aluzinc Roofing Sheet,Holt linear trend,11.456220351574455,13.666009857454178,20,5
+Aluzinc Roofing Sheet,Naive last observation,8.9,10.348912986396204,20,5
+Aluzinc Roofing Sheet,Three-week moving average,11.1,12.572014777097404,20,5
+Corrugated Roofing Sheet,Damped Holt trend,47.406732312091705,61.48258455082694,20,5
+Corrugated Roofing Sheet,Holt linear trend,47.69796422140936,61.80531434864298,20,5
+Corrugated Roofing Sheet,Naive last observation,35.75,48.57417009069738,20,5
+Corrugated Roofing Sheet,Three-week moving average,33.883333333333326,38.87551357288487,20,5
+Longspan Roofing Sheet,Damped Holt trend,7.05202306073833,9.809130292247612,20,5
+Longspan Roofing Sheet,Holt linear trend,9.578362330261978,11.788248286354252,20,5
+Longspan Roofing Sheet,Naive last observation,8.8,10.573551910309043,20,5
+Longspan Roofing Sheet,Three-week moving average,11.866666666666665,13.826303434637426,20,5
+Roofing Accessories,Damped Holt trend,6.482526364225519,8.012403302545849,20,5
+Roofing Accessories,Holt linear trend,6.388858052781328,7.830099771259681,20,5
+Roofing Accessories,Naive last observation,5.85,6.989277502002621,20,5
+Roofing Accessories,Three-week moving average,7.45,8.616843969807043,20,5

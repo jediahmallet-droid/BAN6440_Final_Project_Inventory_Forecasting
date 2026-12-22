@@ -1,0 +1,6 @@
+check,before,after,result
+Rows,96,96,96 rows; 24 weeks × 4 products
+Missing values,0,0,No missing cells in the selected sales table
+Duplicate full rows,0,0,No duplicate full rows
+Unique products,4,4,Four product groups
+Weeks per product,24,24,24 weekly observations per product

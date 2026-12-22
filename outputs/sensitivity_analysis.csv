@@ -1,0 +1,25 @@
+product,model,setting,MAE,RMSE
+Aluzinc Roofing Sheet,Moving average,2-week window,5.5,6.082762530298219
+Aluzinc Roofing Sheet,Moving average,3-week window,7.166666666666671,8.252945602093302
+Aluzinc Roofing Sheet,Moving average,4-week window,9.5,10.344080432788601
+Aluzinc Roofing Sheet,Moving average,6-week window,11.833333333333329,12.521093313995294
+Aluzinc Roofing Sheet,Holt,Undamped trend,7.4736846714799725,8.165446765185633
+Aluzinc Roofing Sheet,Holt,Damped trend,4.626505483639864,5.204981834354795
+Corrugated Roofing Sheet,Moving average,2-week window,6.5,7.433034373659253
+Corrugated Roofing Sheet,Moving average,3-week window,33.91666666666666,34.24219294638965
+Corrugated Roofing Sheet,Moving average,4-week window,32.5,32.839572165300815
+Corrugated Roofing Sheet,Moving average,6-week window,30.583333333333343,30.94394573705458
+Corrugated Roofing Sheet,Holt,Undamped trend,29.34203300809517,29.54636244929742
+Corrugated Roofing Sheet,Holt,Damped trend,28.73406362766368,28.95107335426458
+Longspan Roofing Sheet,Moving average,2-week window,9.75,10.404326023342406
+Longspan Roofing Sheet,Moving average,3-week window,10.75,11.968709203585824
+Longspan Roofing Sheet,Moving average,4-week window,11.5,13.219304066402286
+Longspan Roofing Sheet,Moving average,6-week window,13.25,14.958275301651591
+Longspan Roofing Sheet,Holt,Undamped trend,7.434201648964709,7.571031133451613
+Longspan Roofing Sheet,Holt,Damped trend,9.8532715752288,14.5395673025703
+Roofing Accessories,Moving average,2-week window,1.5,1.9364916731037085
+Roofing Accessories,Moving average,3-week window,4.0,4.183300132670378
+Roofing Accessories,Moving average,4-week window,5.5,5.634713834792322
+Roofing Accessories,Moving average,6-week window,6.666666666666671,6.77823313588759
+Roofing Accessories,Holt,Undamped trend,1.6052379359512372,1.7074565628981946
+Roofing Accessories,Holt,Damped trend,1.483450918275798,1.5616081954070544

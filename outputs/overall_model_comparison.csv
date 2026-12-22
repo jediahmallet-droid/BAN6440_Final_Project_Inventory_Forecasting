@@ -1,0 +1,4 @@
+model,MAE,RMSE
+Holt linear trend,11.463789316122773,11.747574227708215
+Naive last observation,5.5,6.137298481228641
+Three-week moving average,13.958333333333332,14.661786971184789

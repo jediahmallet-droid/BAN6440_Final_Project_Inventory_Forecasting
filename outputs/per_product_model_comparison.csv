@@ -1,0 +1,13 @@
+product,model,MAE,RMSE,test_observations,product_best_model
+Aluzinc Roofing Sheet,Naive last observation,6.0,6.855654600401044,4,True
+Aluzinc Roofing Sheet,Three-week moving average,7.166666666666671,8.252945602093302,4,False
+Aluzinc Roofing Sheet,Holt linear trend,7.473684671479972,8.165446765185633,4,False
+Corrugated Roofing Sheet,Naive last observation,7.25,8.645808232895291,4,True
+Corrugated Roofing Sheet,Three-week moving average,33.91666666666666,34.24219294638965,4,False
+Corrugated Roofing Sheet,Holt linear trend,29.34203300809517,29.54636244929742,4,False
+Longspan Roofing Sheet,Naive last observation,7.25,7.466592261534039,4,True
+Longspan Roofing Sheet,Three-week moving average,10.75,11.968709203585824,4,False
+Longspan Roofing Sheet,Holt linear trend,7.434201648964709,7.571031133451613,4,False
+Roofing Accessories,Naive last observation,1.5,1.5811388300841898,4,True
+Roofing Accessories,Three-week moving average,4.0,4.183300132670378,4,False
+Roofing Accessories,Holt linear trend,1.6052379359512372,1.7074565628981946,4,False
